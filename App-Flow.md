@@ -51,6 +51,6 @@
 
 <img width="903" height="675" alt="Screenshot 2025-08-21 at 4 16 52 PM" src="https://github.com/user-attachments/assets/2a0e6d71-210f-4ea7-bc75-3a59a12714f4" />
 
-## Note : You can see you run logs after running the automation at bottom of home dashboard
+## Note : You can see you run logs after running the automation at bottom of home dashboard(latest 5 , to see all logs click on 3 dots on right and select all logs).
 
 
